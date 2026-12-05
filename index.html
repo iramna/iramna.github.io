@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name — Resume</title>
+  <meta name="description" content="Online resume of Your Name">
+  <style>
+    :root {
+      --bg: #f6f5f2;
+      --paper: #ffffff;
+      --ink: #1d1d1f;
+      --muted: #5f6368;
+      --line: #e4e2dd;
+      --accent: #2b5fd9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121214;
+        --paper: #1b1b1f;
+        --ink: #ececef;
+        --muted: #a0a0a8;
+        --line: #2c2c32;
+        --accent: #7aa2ff;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      padding: 40px 16px;
+    }
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 48px 56px;
+    }
+    header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 28px; }
+    h1 { font-size: 2.2rem; letter-spacing: -0.02em; }
+    .role { font-size: 1.1rem; color: var(--accent); font-weight: 600; margin-top: 2px; }
+    .contact { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; font-size: 0.92rem; color: var(--muted); }
+    .contact a { color: var(--muted); text-decoration: none; }
+    .contact a:hover { color: var(--accent); }
+    section { margin-bottom: 30px; }
+    h2 {
+      font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.12em;
+      color: var(--muted); margin-bottom: 14px;
+    }
+    .item { margin-bottom: 18px; }
+    .item-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .item-title { font-weight: 600; }
+    .item-org { color: var(--muted); }
+    .date { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
+    ul { padding-left: 20px; margin-top: 6px; }
+    li { margin-bottom: 4px; }
+    .skills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .skills span {
+      border: 1px solid var(--line); border-radius: 999px;
+      padding: 3px 12px; font-size: 0.88rem;
+    }
+    a { color: var(--accent); }
+    .actions { text-align: right; max-width: 820px; margin: 0 auto 12px; }
+    .actions button {
+      font: inherit; font-size: 0.9rem; cursor: pointer;
+      background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 8px 16px;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 24px; }
+    @media (max-width: 600px) { .page { padding: 28px 22px; } h1 { font-size: 1.8rem; } }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .page { border: 0; padding: 0; }
+      .actions, footer { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="actions"><button onclick="window.print()">Download PDF</button></div>
+
+  <main class="page">
+    <header>
+      <h1>Your Name</h1>
+      <div class="role">Your Job Title / Field of Study</div>
+      <div class="contact">
+        <span>City, Country</span>
+        <a href="mailto:you@example.com">you@example.com</a>
+        <a href="https://github.com/iramna">github.com/iramna</a>
+        <a href="https://linkedin.com/in/your-profile">linkedin.com/in/your-profile</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>Two or three sentences about who you are, what you're good at, and what kind of role or opportunity you're looking for.</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="item">
+        <div class="item-head">
+          <div><span class="item-title">Job Title</span> · <span class="item-org">Company Name</span></div>
+          <span class="date">Jan 2024 – Present</span>
+        </div>
+        <ul>
+          <li>What you did and the result — use numbers where you can (e.g. "cut processing time by 30%").</li>
+          <li>Another key responsibility or achievement.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <div><span class="item-title">Previous Job Title</span> · <span class="item-org">Company Name</span></div>
+          <span class="date">Jun 2022 – Dec 2023</span>
+        </div>
+        <ul>
+          <li>Achievement or responsibility.</li>
+          <li>Achievement or responsibility.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-head">
+          <div><span class="item-title">Degree, Major</span> · <span class="item-org">University Name</span></div>
+          <span class="date">2018 – 2022</span>
+        </div>
+        <p class="item-org">GPA, honors, or relevant coursework (optional)</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="item">
+        <div class="item-head">
+          <div><span class="item-title"><a href="https://github.com/iramna">Project Name</a></span></div>
+          <span class="date">2024</span>
+        </div>
+        <p>One line on what it does and the tools you used.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>Skill 1</span><span>Skill 2</span><span>Skill 3</span>
+        <span>Skill 4</span><span>Skill 5</span><span>Skill 6</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <p>Language (Native) · Language (Fluent)</p>
+    </section>
+  </main>
+
+  <footer>© 2026 Your Name</footer>
+</body>
+</html>
